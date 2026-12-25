@@ -13,4 +13,9 @@ signal = 40 + 5 * study_hours
 print("Expected Marks:")
 print(signal)
 
+rng = np.random.default_rng(42)
 
+noise = rng.normal(0, 5, size=10)
+
+print("Noise:")
+print(noise)
