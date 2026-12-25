@@ -25,3 +25,10 @@ actual_marks = signal + noise
 
 print("Actual Marks:")
 print(actual_marks)
+
+# Calculate variance
+signal_variance = np.var(signal)
+noise_variance = np.var(noise)
+
+print("Signal Variance:", signal_variance)
+print("Noise Variance:", noise_variance)
