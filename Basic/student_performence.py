@@ -19,3 +19,9 @@ noise = rng.normal(0, 5, size=10)
 
 print("Noise:")
 print(noise)
+
+# Calculate actual marks
+actual_marks = signal + noise
+
+print("Actual Marks:")
+print(actual_marks)
