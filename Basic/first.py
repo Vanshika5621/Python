@@ -6,3 +6,6 @@ print("total marks:",total)
 
 count = len(student_marks)
 print('count:',count)
+
+average = total/count
+print("average:",average)
