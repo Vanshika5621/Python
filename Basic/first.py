@@ -11,5 +11,11 @@ average = total/count
 print("average:",average)
 
 max_marks = max(student_marks)
- 
+
 print('max_marks:',max_marks)
+
+min_marks = min(student_marks)
+print("min_marks:",min_marks)
+
+marks_average = average > 70
+print('marks_average:',marks_average)
