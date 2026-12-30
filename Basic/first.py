@@ -9,3 +9,7 @@ print('count:',count)
 
 average = total/count
 print("average:",average)
+
+max_marks = max(student_marks)
+ 
+print('max_marks:',max_marks)
