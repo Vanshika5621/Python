@@ -4,3 +4,5 @@ for n in student_marks:
     print("A++")
  elif n >= 70:
     print("A+")
+ elif n >= 50:
+    print("B")    
